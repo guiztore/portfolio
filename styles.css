@@ -1,0 +1,709 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    background-color: #1C1B22;
+    margin-left: 131px;
+    margin-right: 131px;
+    font-family: 'Inter';
+    color: white;
+}
+
+body a {
+    font-family: 'Inter';
+    color: white;
+}
+
+/* ---- BURGER MENU ---- */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Menu caché sur mobile */
+.nav_bar {
+  display: flex;
+  gap: 50px;
+}
+
+.header {
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo_and_nav {
+    display: flex;
+    gap: 59px;
+    align-items: center;
+}
+
+.nav_bar {
+    display: flex;
+    gap: 50px;
+}
+
+.nav_bar a {
+    cursor: pointer;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.nav_bar a:hover {
+    background-color: #362E37;
+}
+
+.logos {
+    display: flex;
+    gap: 15px;
+}
+
+.header_buttons {
+    background-color: #382D3C;
+    border-radius: 3px;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    margin-top: 80px;
+    gap: 75px;
+}
+
+.img_hero {
+    width: 425px;
+    height: 443px;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.purple_text {
+    background: linear-gradient(to right, #9300DD, #C250FB);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero_informations {
+    min-width: 0;
+}
+
+.hero_informations p {
+    font-size: 16px;
+    font-weight: 200;
+    color: white;
+}
+
+.cta {
+    display: flex;
+    background-color: #362E37;
+    border-radius: 3px;
+    cursor: pointer;
+    border: none;
+    justify-content: center;
+    color: white;
+    font-family: 'Inter';
+    font-size: 16px;
+    align-content: center;
+    gap: 10px;
+    padding: 10px 10px;
+    transition: background-color 0.3s ease;
+}
+
+.cta:hover {
+    background-color: #484149;
+}
+
+.hero_ctas {
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.hero_ctas a {
+    text-decoration: none;
+}
+
+.logo_tools {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 37px;
+}
+
+.tool {
+    width: 50px;
+    height: 50px;
+}
+
+.logo_tools p {
+    font-size: 20px;
+    font-family: 'Inter';
+    color: white;
+    font-weight: 500;
+}
+
+.skills {
+    margin-top: 130px;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.my_skills {
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.title_skill {
+    display: flex;
+    gap: 30px;
+}
+
+h3 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.card_skill {
+    padding: 15px 30px;
+    background-color: #424147;
+    border-radius: 8px;
+    width: 380px;
+    height: 530px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.checklist {
+    display: flex;
+    gap: 10px;
+}
+
+.checklist p {
+    font-size: 16px;
+    margin: 0;
+}
+
+.works {
+    margin-top: 130px;
+}
+
+.projects {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.project_website {
+    width: 550px;
+    height: 510px;
+    background-color: #424147;
+    border-radius: 6px;
+    padding: 6px 11px;
+}
+
+#canidea {
+    width: 550px;
+    height: auto;
+}
+
+.underline {
+    border-bottom: 1px solid #fff;
+    padding-bottom: 0.1px;
+}
+
+.text_cta {
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    font-family: 'Inter';
+    font-size: 18px;
+    font-weight: 600;
+    background: linear-gradient(to right, #9300DD, #C250FB);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: pointer;
+}
+
+.text_cta:hover {
+    font-weight: 800;
+}
+
+.logo_projects {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+#aupa {
+    width: 550px;
+    height: auto;
+}
+
+#flg {
+    width: 550px;
+    height: auto;
+}
+
+#cfperformance {
+    width: 550px;
+    height: auto;
+}
+
+.contact_section {
+    margin-top: 130px;
+}
+
+.calendly_reservation {
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendly-inline-widget {
+    width: 600px;
+    border-radius: 10px;
+}
+
+.call-me {
+    height: 526px;
+    width: 481px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.footer {
+    margin-top: 100px;
+}
+
+.separator {
+    filter: blur(3px);
+}
+
+.footer_element {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_mentions {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer_mentions p {
+    font-size: 12px;
+    font-weight: 300;
+}
+
+@media (max-width : 767px) {
+body {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.burger {
+    display: flex;
+  }
+
+  .nav_bar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px; /* sous ton header */
+    left: 0;
+    width: 100%;
+    background-color: #1C1B22;
+    padding: 20px 0;
+    text-align: center;
+    gap: 20px;
+    border-top: 1px solid #362E37;
+  }
+
+  .nav_bar.active {
+    display: flex;
+  }
+
+  .nav_bar a {
+    display: block;
+    padding: 10px 0;
+  }
+
+  /* Animation burger en croix */
+  .burger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .burger.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 80px;
+    gap: 15px;
+}
+
+.img_hero {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.hero_informations p {
+    text-align: center;
+}
+
+.hero_ctas {
+    justify-content: center;
+}
+
+.logo_tools {
+    gap: 10px;
+    justify-content: center;
+}
+
+.logo_tools p {
+    font-size: 14px;
+}
+
+.tool {
+    width: 30px;
+}
+
+.skills {
+    margin-top: 100px;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.my_skills {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card_skill {
+    width: 80%;
+}
+
+.works {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.project_website {
+    width: 90%;
+    max-width: 550px;
+}
+
+#second_projects {
+    margin-top: 10px;
+}
+
+#canidea {
+    width: 100%;
+    max-width: 550px;
+}
+
+#aupa {
+    width: 100%;
+    max-width: 550px;
+}
+
+#cfperformance {
+    width: 100%;
+    max-width: 550px;
+}
+
+#flg {
+    width: 100%;
+    max-width: 550px;
+}
+
+.contact_section {
+    margin-top: 100px;
+}
+
+.calendly_reservation {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.calendly-inline-widget {
+    width: 90%;
+}
+
+.call-me {
+    width: 90%;
+}
+
+.footer_mentions p {
+    display: flex;
+    justify-content: center;
+}
+}
+
+@media (max-width: 1024px) {
+    body {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.burger {
+    display: flex;
+  }
+
+  .nav_bar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px; /* sous ton header */
+    left: 0;
+    width: 100%;
+    background-color: #1C1B22;
+    padding: 20px 0;
+    text-align: center;
+    gap: 20px;
+    border-top: 1px solid #362E37;
+  }
+
+  .nav_bar.active {
+    display: flex;
+  }
+
+  .nav_bar a {
+    display: block;
+    padding: 10px 0;
+  }
+
+  /* Animation burger en croix */
+  .burger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .burger.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 80px;
+    gap: 15px;
+}
+
+.img_hero {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.hero_informations p {
+    text-align: center;
+}
+
+.hero_ctas {
+    justify-content: center;
+}
+
+.logo_tools {
+    gap: 10px;
+    justify-content: center;
+}
+
+.logo_tools p {
+    font-size: 14px;
+}
+
+.tool {
+    width: 30px;
+}
+
+.skills {
+    margin-top: 100px;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.my_skills {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card_skill {
+    width: 80%;
+}
+
+.works {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.project_website {
+    width: 90%;
+    max-width: 550px;
+}
+
+#second_projects {
+    margin-top: 10px;
+}
+
+#canidea {
+    width: 100%;
+    max-width: 550px;
+}
+
+#aupa {
+    width: 100%;
+    max-width: 550px;
+}
+
+#cfperformance {
+    width: 100%;
+    max-width: 550px;
+}
+
+#flg {
+    width: 100%;
+    max-width: 550px;
+}
+
+.contact_section {
+    margin-top: 100px;
+}
+
+.calendly_reservation {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.calendly-inline-widget {
+    width: 90%;
+}
+
+.call-me {
+    width: 90%;
+}
+
+.footer_mentions p {
+    display: flex;
+    justify-content: center;
+}
+}
+
+@media (max-width: 1200px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    .logo_tools {
+        display: none;
+    }
+}
+
+@media (max-width: 1300px) {
+    .logo_tools {
+        display: none;
+    }
+
+    .card_skill {
+        height: 700px;
+    }
+
+    .works {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.project_website {
+    width: 90%;
+    max-width: 550px;
+}
+}
